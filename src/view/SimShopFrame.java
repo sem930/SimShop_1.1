@@ -244,16 +244,6 @@ public class SimShopFrame extends JFrame implements SimShopView {
         return (String) formTariffBox.getSelectedItem();
     }
 
-    public void clearForm() {
-        fullNameField.setText("");
-        seriesField.setText("");
-        numberField.setText("");
-        codeField.setText("");
-        phoneField.setText("");
-        dateField.setText("03.12.2026");
-        formTariffBox.setSelectedIndex(0);
-    }
-
     @Override
     public String[] formValues() {
         return new String[]{

@@ -38,9 +38,6 @@ public class SimShopPresenter implements SimShopListener {
         }
 
         view.clearError();
-        if (view instanceof SimShopFrame frame) {
-            frame.clearForm();
-        }
         refreshAll();
     }
 
