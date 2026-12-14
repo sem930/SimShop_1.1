@@ -24,7 +24,8 @@ public class ModelRunner {
         model.top3(all).forEach(System.out::println);
 
 
-        System.out.println("Ошибки");
+        System.out.println("Возможные ошибки");
+        System.out.println("ФИО с ё: " + model.tryAdd("Валерия Серёгина", "4512", "123456", "450-001", "+79993501122", "03.12.2026", "Старт"));
         System.out.println("ФИО с цифрой: " + model.tryAdd("Анна1", "4512", "123456", "450-001", "+79990001122", "03.12.2026", "Старт"));
         System.out.println("Неверная дата (32.12): " + model.tryAdd("Анна Смирнова", "4512", "123456", "450-001", "+79990001133", "32.12.2026", "Старт"));
 
